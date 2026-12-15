@@ -5,6 +5,14 @@
 .env.*
 !.env.example
 
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars
+!*.tfvars.example
+*.backup
+
 # Python
 __pycache__/
 *.py[cod]
@@ -13,9 +21,8 @@ venv/
 
 # Deployment artifacts
 *.zip
-lambda-deployment.zip
 
-# OS/editor
+# OS and editor
 .DS_Store
 Thumbs.db
 .vscode/
