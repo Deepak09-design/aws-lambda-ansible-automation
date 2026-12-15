@@ -1,0 +1,14 @@
+{
+  "version": "0",
+  "id": "example-autoscaling-launch-event",
+  "detail-type": "EC2 Instance Launch Successful",
+  "source": "aws.autoscaling",
+  "account": "123456789012",
+  "time": "2026-12-15T12:00:00Z",
+  "region": "us-east-1",
+  "resources": [],
+  "detail": {
+    "AutoScalingGroupName": "REPLACE_WITH_YOUR_ASG_NAME",
+    "EC2InstanceId": "i-0123456789abcdef0"
+  }
+}
